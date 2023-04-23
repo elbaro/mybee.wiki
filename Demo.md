@@ -69,3 +69,4 @@ latency_count{query="SELECT * FROM users;",client_ip="172.17.0.1"} 10
 ```
 
 4. Setup Prometheus & Grafana to visualize them
+![image](https://user-images.githubusercontent.com/1851290/233844373-b653987f-7fd4-4705-b056-2f3a852f75a3.png)
