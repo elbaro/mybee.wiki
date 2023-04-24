@@ -7,4 +7,5 @@
 ```
 ❯ mysqlslap --concurrency=5 --iterations=20 --number-int-cols=2 --number-char-cols=3 --auto-generate-sql
 ```
+
 <img src='https://user-images.githubusercontent.com/1851290/233970598-443aba56-5b1b-480b-a6e0-3f43afb56bc4.png' width='800px' />
